@@ -3,7 +3,7 @@ module github.com/swilcox/go-monitor-ssd1306
 go 1.25.0
 
 require (
-	golang.org/x/image v0.38.0
+	golang.org/x/image v0.41.0
 	periph.io/x/conn/v3 v3.7.2
 	periph.io/x/devices/v3 v3.7.3
 	periph.io/x/host/v3 v3.8.3
